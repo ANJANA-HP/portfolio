@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of a BCA first-year student learning programming and building projects.">
+  <title>ANJANA HP | BCA Student Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">ANJANA HP<span>.</span></a>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#skills" class="nav-link">Skills</a>
+    <a href="#achievements" class="nav-link">Achievements</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#certifications" class="nav-link">Certifications</a>
+    <a href="#activities" class="nav-link">Activities</a>
+    <a href="#contact" class="nav-link">Contact</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode">☾</button>
+  </nav>
+</header>
+
+<main>
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="floaters" aria-hidden="true">
+    <span style="--x:8%;--y:20%;--d:0s">{ }</span>
+    <span style="--x:85%;--y:15%;--d:1.2s">&lt;/&gt;</span>
+    <span style="--x:75%;--y:75%;--d:2.4s">print()</span>
+    <span style="--x:12%;--y:78%;--d:0.6s">int x;</span>
+    <span style="--x:50%;--y:8%;--d:1.8s">#include</span>
+  </div>
+  <div class="hero-text">
+    <p class="hero-hello">Hi, I'm</p>
+    <h1>ANJANA HP</h1>
+    <h2 class="typing-line"><span id="typing"></span><span class="cursor">|</span></h2>
+    <p class="hero-meta">BCA 1st-Year Student &mdash; JAIN UNIVERSITY KOCHI</p>
+    <p class="hero-intro">An enthusiastic BCA student passionate about programming, technology, problem-solving, and building creative digital solutions. Currently exploring the world of computer science and developing practical skills through projects and continuous learning.</p>
+    <div class="hero-buttons">
+      <a href="resume.pdf" class="btn btn-primary" download>Download Resume</a>
+      <a href="#projects" class="btn btn-outline">View My Projects</a>
+    </div>
+    <div class="social">
+      <a href="https://github.com/ANJANA-HP" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <!-- Replace with: <img src="images/me.jpg" alt="Photo of ANJANA HP"> -->
+    <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">Your photo here</div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section reveal">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-grid">
+    <article class="card"><h3>Education</h3><p>I'm in the first year of my BCA. Before this, I completed [YOUR PREVIOUS QUALIFICATION]. Write a sentence about your background here.</p></article>
+    <article class="card"><h3>Why BCA</h3><p>Write why you chose BCA. For example: you enjoy solving problems and want to turn ideas into working software.</p></article>
+    <article class="card"><h3>Interests</h3><p>Describe what draws you to computer science and which areas of programming you enjoy most so far.</p></article>
+    <article class="card"><h3>Learning Goals</h3><p>List what you want to learn this year, such as stronger C and Python basics, Git, and building small projects regularly.</p></article>
+    <article class="card wide"><h3>Career Aspirations</h3><p>Share the kind of work you hope to do after graduation. It is fine to still be exploring.</p></article>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section alt reveal">
+  <h2 class="section-title">Technical Skills</h2>
+  <p class="section-sub">Click the × on a skill you haven't learned yet to remove it. Add your own below. Levels reflect where I am right now.</p>
+  <div id="skillsContainer"></div>
+  <form class="add-skill" id="addSkillForm">
+    <select id="skillGroup" aria-label="Skill group"></select>
+    <input type="text" id="skillName" placeholder="New skill, e.g. C++" aria-label="Skill name" required>
+    <select id="skillLevel" aria-label="Skill level">
+      <option value="25">Beginner</option><option value="50">Learning</option><option value="70">Comfortable</option>
+    </select>
+    <button type="submit" class="btn btn-primary">Add skill</button>
+  </form>
+</section>
+
+<!-- ===== ACHIEVEMENTS ===== -->
+<section id="achievements" class="section achievements reveal">
+  <h2 class="section-title">Achievements</h2>
+  <p class="section-sub">Every entry below is a sample placeholder. Replace each with something you have genuinely done.</p>
+  <div class="filters" id="achFilters" role="group" aria-label="Filter achievements"></div>
+  <div class="ach-grid" id="achGrid"></div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section alt reveal">
+  <h2 class="section-title">Projects</h2>
+  <p class="section-sub">Sample project ideas. Tap a card to flip it and read more.</p>
+  <div class="project-grid" id="projectGrid"></div>
+</section>
+
+<!-- ===== CERTIFICATIONS ===== -->
+<section id="certifications" class="section reveal">
+  <h2 class="section-title">Certifications</h2>
+  <p class="section-sub">Sample placeholders. Add your real certificates in script.js.</p>
+  <div class="cert-grid" id="certGrid"></div>
+</section>
+
+<!-- ===== ACTIVITIES + EDUCATION ===== -->
+<section id="activities" class="section alt reveal">
+  <h2 class="section-title">Workshops and Activities</h2>
+  <ol class="timeline" id="activityTimeline"></ol>
+  <h2 class="section-title edu-title">Education</h2>
+  <ol class="timeline" id="eduTimeline"></ol>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section reveal">
+  <h2 class="section-title">Contact</h2>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <p>Want to talk about a project, a study group, or an opportunity? Reach out.</p>
+      <p><strong>Email:</strong> <a href="mailto:your.email@example.com">your.email@example.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener">linkedin.com/in/your-username</a></p>
+      <p><strong>GitHub:</strong> <a href="https://github.com/ANJANA-HP" target="_blank" rel="noopener">github.com/ANJANA-HP</a></p>
+      <p><strong>Location:</strong> [Your city, country]</p>
+    </div>
+    <form class="card contact-form" id="contactForm" novalidate>
+      <label for="cName">Name</label>
+      <input id="cName" type="text" autocomplete="name">
+      <small class="error" id="errName"></small>
+      <label for="cEmail">Email</label>
+      <input id="cEmail" type="email" autocomplete="email">
+      <small class="error" id="errEmail"></small>
+      <label for="cSubject">Subject</label>
+      <input id="cSubject" type="text">
+      <small class="error" id="errSubject"></small>
+      <label for="cMessage">Message</label>
+      <textarea id="cMessage" rows="5"></textarea>
+      <small class="error" id="errMessage"></small>
+      <button type="submit" class="btn btn-primary">Check message</button>
+      <p class="form-note" id="formNote">This form only checks your input. It has no backend, so nothing is sent.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><p>&copy; <span id="year"></span> ANJANA HP. Built with HTML, CSS and JavaScript.</p></footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<!-- Certificate preview popup -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close preview">×</button>
+    <h3 id="modalTitle"></h3>
+    <div class="modal-img" id="modalImg"></div>
+    <p id="modalText"></p>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
